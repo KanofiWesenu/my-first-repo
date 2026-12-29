@@ -1,4 +1,2 @@
 # My First Repository
-
-This line was written on main.
-
+This line combines the main and feature changes.
